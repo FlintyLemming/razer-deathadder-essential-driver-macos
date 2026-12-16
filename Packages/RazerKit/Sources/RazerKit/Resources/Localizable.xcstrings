@@ -20,6 +20,12 @@
             "state" : "translated",
             "value" : "%1$@：期望 %2$@，读回 %3$@"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: beklenen %@, okunan %@"
+          }
         }
       }
     },
@@ -41,6 +47,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "按钮 %lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuş %lld"
           }
         }
       }
@@ -64,6 +76,12 @@
             "state" : "translated",
             "value" : "未找到 DeathAdder Essential"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DeathAdder Essential bulunamadı"
+          }
         }
       }
     },
@@ -85,6 +103,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Delete（退格）"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sil (Backspace)"
           }
         }
       }
@@ -108,6 +132,12 @@
             "state" : "translated",
             "value" : "设备返回 %1$@ %2$@"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aygıt yanıtı: %@ %@"
+          }
         }
       }
     },
@@ -129,6 +159,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "禁用"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devre Dışı"
           }
         }
       }
@@ -152,6 +188,12 @@
             "state" : "translated",
             "value" : "编辑与导航"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Düzenleme ve Gezinme"
+          }
         }
       }
     },
@@ -173,6 +215,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打开设备失败（IOReturn %@）"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aygıt açılamadı (IOReturn %@)"
           }
         }
       }
@@ -196,6 +244,12 @@
             "state" : "translated",
             "value" : "功能键"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İşlev Tuşları"
+          }
         }
       }
     },
@@ -217,6 +271,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "HID 收发失败（IOReturn %@）"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HID aktarımı başarısız (IOReturn %@)"
           }
         }
       }
@@ -240,6 +300,12 @@
             "state" : "translated",
             "value" : "键码 %@"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuş Kodu %@"
+          }
         }
       }
     },
@@ -261,6 +327,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "小键盘"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sayısal Tuş Takımı"
           }
         }
       }
@@ -284,6 +356,12 @@
             "state" : "translated",
             "value" : "小键盘 %@"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sayısal Tuş %@"
+          }
         }
       }
     },
@@ -305,6 +383,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "左键"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sol Tuş"
           }
         }
       }
@@ -328,6 +412,12 @@
             "state" : "translated",
             "value" : "鼠标左键"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sol Tık"
+          }
         }
       }
     },
@@ -349,6 +439,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "字母"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Harfler"
           }
         }
       }
@@ -372,6 +468,12 @@
             "state" : "translated",
             "value" : "应答格式异常 %@"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatalı yanıt %@"
+          }
         }
       }
     },
@@ -393,6 +495,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "中键（滚轮按下）"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orta Tuş (Tekerlek Tıklaması)"
           }
         }
       }
@@ -416,6 +524,12 @@
             "state" : "translated",
             "value" : "鼠标中键"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orta Tık"
+          }
         }
       }
     },
@@ -437,6 +551,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "修饰键（单独按下）"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Değiştirici Tuşlar (Tek Başına)"
           }
         }
       }
@@ -460,6 +580,12 @@
             "state" : "translated",
             "value" : "鼠标按钮 %lld"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare Tuşu %lld"
+          }
         }
       }
     },
@@ -481,6 +607,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "鼠标按钮 4（后退）"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare Tuşu 4 (Geri)"
           }
         }
       }
@@ -504,6 +636,12 @@
             "state" : "translated",
             "value" : "鼠标按钮 5（前进）"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare Tuşu 5 (İleri)"
+          }
         }
       }
     },
@@ -525,6 +663,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "静音"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessiz"
           }
         }
       }
@@ -548,6 +692,12 @@
             "state" : "translated",
             "value" : "没有访问该设备的权限（需要“输入监控”授权）"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aygıta erişim izni yok (Girdi İzleme izni gerekli)"
+          }
         }
       }
     },
@@ -569,6 +719,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "设备无应答 %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aygıttan yanıt yok %@"
           }
         }
       }
@@ -592,6 +748,12 @@
             "state" : "translated",
             "value" : "数字"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rakamlar"
+          }
         }
       }
     },
@@ -613,6 +775,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "写入后读回不一致：%@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yazma sonrası geri okunan değer uyuşmuyor: %@"
           }
         }
       }
@@ -636,6 +804,12 @@
             "state" : "translated",
             "value" : "右键"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağ Tuş"
+          }
         }
       }
     },
@@ -657,6 +831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "鼠标右键"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağ Tık"
           }
         }
       }
@@ -680,6 +860,12 @@
             "state" : "translated",
             "value" : "右 Command"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağ Command"
+          }
         }
       }
     },
@@ -701,6 +887,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "右 Control"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağ Control"
           }
         }
       }
@@ -724,6 +916,12 @@
             "state" : "translated",
             "value" : "右 Option"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağ Option"
+          }
         }
       }
     },
@@ -745,6 +943,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "右 Shift"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağ Shift"
           }
         }
       }
@@ -768,6 +972,12 @@
             "state" : "translated",
             "value" : "滚轮下滚"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aşağı Kaydır"
+          }
         }
       }
     },
@@ -789,6 +999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "滚轮上滚"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yukarı Kaydır"
           }
         }
       }
@@ -812,6 +1028,12 @@
             "state" : "translated",
             "value" : "侧键 · 靠下"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yan Tuş · Alt"
+          }
         }
       }
     },
@@ -833,6 +1055,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "侧键 · 靠上"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yan Tuş · Üst"
           }
         }
       }
@@ -856,6 +1084,12 @@
             "state" : "translated",
             "value" : "符号"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simgeler"
+          }
         }
       }
     },
@@ -877,6 +1111,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "系统"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem"
           }
         }
       }
@@ -900,6 +1140,12 @@
             "state" : "translated",
             "value" : "未知(%lld)"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilinmiyor (%lld)"
+          }
         }
       }
     },
@@ -921,6 +1167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未知 mode %lld  [%@]"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilinmeyen mod %lld  [%@]"
           }
         }
       }
@@ -944,6 +1196,12 @@
             "state" : "translated",
             "value" : "音量 −"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sesi Azalt"
+          }
         }
       }
     },
@@ -965,6 +1223,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "音量 +"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sesi Artır"
           }
         }
       }
