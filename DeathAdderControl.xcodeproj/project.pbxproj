@@ -123,6 +123,7 @@
 				en,
 				"zh-Hans",
 				"zh-Hant",
+				tr,
 			);
 			mainGroup = C8A01315683CE2E63AD4E133;
 			minimizedProjectReferenceProxies = 1;
